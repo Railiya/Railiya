@@ -18,7 +18,7 @@
 
 ## Games
 
-![MarshalHeader](Resources/marshal_header.png)
+![MarshalHeader](Resources/marshal_header.jpg)
 
 **[Marshal: The End of The Western Era](https://store.steampowered.com/app/3165040/Marshal_The_End_of_The_Western_Era/)**
 
